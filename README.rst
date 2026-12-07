@@ -147,3 +147,7 @@ Feel free to ask questions on the `mailing list <https://groups.google.com/forum
    :target: https://coveralls.io/r/quantopian/zipline
 
 .. _`Zipline Install Documentation` : https://www.zipline.io/install
+Related MCP resources
+=====================
+
+- `sec-edgar-filings-10k-8k-mcp <https://mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/>`_
